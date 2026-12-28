@@ -1,0 +1,16 @@
+{
+  "name": "MotoLogger PRO",
+  "short_name": "MotoLogger",
+  "start_url": "./motologger_pro.html",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0A0D12",
+  "theme_color": "#0A0D12",
+  "icons": [
+    {
+      "src": "icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
